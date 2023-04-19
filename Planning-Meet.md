@@ -8,3 +8,28 @@ Welcome to the 2022-Fullstack-Proyecto-Integrador wiki!
 * Creación de un nuevo repositorio sobre el repositorio anterior para trabajar con los nuevos integrantes
 * Debate sobre las herramientas que vamos a utilizar en esta primera instancia.
 * Síntesis de las actividades a realizar y Resolución de dudas.
+
+
+
+
+# Segundo encuentro 19/04
+## Definición Sprint 0
+
+### Objetivos:
+* Resolución de dudas de los diferentes equipos.
+* Coaching y coordinación por parte del Scrum master al equipo de trabajo.
+* compartir los requerimientos funcionales y no funcionales del proyecto ecommerce, con respecto al documento subido en la web sobre caracteristicas de la misma.
+* plasmar las acciones usuario cliente- usuario hotel.
+* revision del documento iEEE380 del año anterior y actualizacion de los nuevos requerimientos.
+* se linkea el proyecto del repo anterior https://github.com/FedeGonzalez2016/2022-Fullstack-Proyecto-Integrador.
+* mapa de sitio bocetado.
+
+### Integrantes confirmados:
+* Natalia Andrea Moroni
+* Federico Gonzalez
+* Fernando Manuel Tadeo Suárez
+* Juan Marcelo Cajal
+* Martín Daniel García 
+* Victoria Inés Avalos
+* Shirley Luz Frassa
+* Valentina Mercedes Carrascal
