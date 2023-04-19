@@ -20,9 +20,9 @@ Welcome to the 2022-Fullstack-Proyecto-Integrador wiki!
 * Coaching y coordinación por parte del Scrum master al equipo de trabajo.
 * compartir los requerimientos funcionales y no funcionales del proyecto ecommerce, con respecto al documento subido en la web sobre caracteristicas de la misma.
 * plasmar las acciones usuario cliente- usuario hotel.
-* revision del documento iEEE380 del año anterior y actualizacion de los nuevos requerimientos.
+* Revisación del documento iEEE380 del año anterior y actualizacion de los nuevos requerimientos.
 * se linkea el proyecto del repo anterior https://github.com/FedeGonzalez2016/2022-Fullstack-Proyecto-Integrador.
-* mapa de sitio bocetado.
+* Boceto de mapa de sitio.
 
 ### Integrantes confirmados:
 * Natalia Andrea Moroni
