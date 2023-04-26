@@ -33,3 +33,18 @@ Welcome to the 2022-Fullstack-Proyecto-Integrador wiki!
 * Victoria Inés Avalos
 * Shirley Luz Frassa
 * Valentina Mercedes Carrascal
+
+
+
+# Tercer encuentro 25/04
+## Sprint 1 /Angular
+
+###Objetivos:
+
+* Debate sobre resultados obtenidos en el Sprint 0
+* Se presenta formulario con habilidades blandas y duras de cada integrante_
+* Demostracion de angular en vivo con una compañera
+* Lectura y division de los issues y userstories
+* Verificación de los tiempos con los requerimientos del proyecto.
+* Definicion de modulos y componentes dentro del proyecto
+* division de los mismos
