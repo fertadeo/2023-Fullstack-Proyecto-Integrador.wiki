@@ -48,3 +48,14 @@ Welcome to the 2022-Fullstack-Proyecto-Integrador wiki!
 * Verificación de los tiempos con los requerimientos del proyecto.
 * Definicion de modulos y componentes dentro del proyecto
 * division de los mismos
+
+# Cuarto encuentro 02/05
+## Sprint 1 /Angular - Documentacion de Backend - Script Bases de datos
+
+###Objetivos:
+
+* División del equipo en 2 subequipos: Frontend y Backend.
+* Se asignan tareas del presente sprint a los subequipos.
+* Presentación de los avances de cada equipo y consulta de dudas generales.
+* Revisión del product backlog y actualización de tareas/issues.
+* Reafirmación de prioridades acorde al tiempo restante para finalizar sprint con producto minimo viable.
