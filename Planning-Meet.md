@@ -59,3 +59,17 @@ Welcome to the 2022-Fullstack-Proyecto-Integrador wiki!
 * Presentación de los avances de cada equipo y consulta de dudas generales.
 * Revisión del product backlog y actualización de tareas/issues.
 * Reafirmación de prioridades acorde al tiempo restante para finalizar sprint con producto minimo viable.
+
+
+
+# Quinto encuentro 09/05
+## Sprint 2 /Angular - Django
+
+### Objetivos:
+
+*  lectura del sprint 2
+* revision del cierre de sprint 1
+* reagrupacion de equipo 
+* reeleccion de scrum master: Shirley/Valentina
+* debate sobre mesa de trabajo
+* reestructuracion de repositorio para trabajr en conjunto angular y django
