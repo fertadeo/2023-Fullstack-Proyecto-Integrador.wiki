@@ -39,7 +39,7 @@ Welcome to the 2022-Fullstack-Proyecto-Integrador wiki!
 # Tercer encuentro 25/04
 ## Sprint 1 /Angular
 
-###Objetivos:
+### Objetivos:
 
 * Debate sobre resultados obtenidos en el Sprint 0
 * Se presenta formulario con habilidades blandas y duras de cada integrante_
@@ -52,7 +52,7 @@ Welcome to the 2022-Fullstack-Proyecto-Integrador wiki!
 # Cuarto encuentro 02/05
 ## Sprint 1 /Angular - Documentacion de Backend - Script Bases de datos
 
-###Objetivos:
+### Objetivos:
 
 * División del equipo en 2 subequipos: Frontend y Backend.
 * Se asignan tareas del presente sprint a los subequipos.
@@ -73,3 +73,26 @@ Welcome to the 2022-Fullstack-Proyecto-Integrador wiki!
 * reeleccion de scrum master: Shirley/Valentina
 * debate sobre mesa de trabajo
 * reestructuracion de repositorio para trabajr en conjunto angular y django
+
+
+
+# Sexto encuentro 12/05
+## Sprint 2 /Angular - Django
+
+### Objetivos:
+
+* Puesta en común sobre los avances en la lectura del material para el sprint 2.
+* Debate y definición de los Servicios requeridos para los Componentes creados en Angular.
+* Debate sobre posibles métodos que contendrían los Servicios.
+
+
+
+# Séptimo encuentro 16/05
+## Sprint 2 /Angular - Django
+
+### Objetivos:
+
+* Trabajar cada equipo (Front y Back) por separado para profundizar en las temáticas que le atañe a cada grupo.
+* Puesta en común sobre los avances en la lectura de material extra y asistencia a clases sobre Django para resolver dudas grupales y particulares.
+* Debate y definición de las diferentes Aplicaciones que serán creadas dentro del proyecto de Django.
+* Revisión de tareas pendientes para poner en marcha la DB y Django, distribución de las mismas y ordenamiento por prioridad.
