@@ -96,3 +96,16 @@ Welcome to the 2022-Fullstack-Proyecto-Integrador wiki!
 * Puesta en común sobre los avances en la lectura de material extra y asistencia a clases sobre Django para resolver dudas grupales y particulares.
 * Debate y definición de las diferentes Aplicaciones que serán creadas dentro del proyecto de Django.
 * Revisión de tareas pendientes para poner en marcha la DB y Django, distribución de las mismas y ordenamiento por prioridad.
+
+# Octavo encuentro 23/05
+## Sprint 3 /Angular - Django (Mejora-Continuación)
+
+### Objetivos:
+
+* Se realiza exposición y lectura colectiva de los requisitos pertinentes al nuevo Sprint.
+* Se divide tareas para las dos grandes áreas que componen al presente grupo:
+-Frontend: Formularios Reactivos, Conexión con backend, etc.
+-Backend: Api Rest, Endpoints, Validación a través de token, registro de 3 servicios, etc.
+-Documentación: Actualizar documento IEEE830 y wiki.
+* Planeamiento de tiempos y organización para la posterior grabación del video de presentación del Proyecto.
+* Se definen nuevos Scrum Master para actual Sprint.
