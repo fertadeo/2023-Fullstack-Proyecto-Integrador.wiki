@@ -2,8 +2,8 @@ Projecto Fullstack-Proyecto-Integrador
 
 ------------------------------------------------------
 
-# Encuentro 11/04 (Planning Meeting)
-## Sprint 0
+# Encuentro 11/04 
+## Sprint 0 (Planning Meeting)
 
 ### Objetivos:
 * Presentación del equipo
