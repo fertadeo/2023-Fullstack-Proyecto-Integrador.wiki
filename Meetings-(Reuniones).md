@@ -1,6 +1,9 @@
-Welcome to the 2022-Fullstack-Proyecto-Integrador wiki!
-# Primer encuentro 11/04 
-## Organización del Sprint 0
+Projecto Fullstack-Proyecto-Integrador
+
+------------------------------------------------------
+
+# Encuentro 11/04 (Planning Meeting)
+## Sprint 0
 
 ### Objetivos:
 * Presentación del equipo
@@ -9,11 +12,10 @@ Welcome to the 2022-Fullstack-Proyecto-Integrador wiki!
 * Debate sobre las herramientas que vamos a utilizar en esta primera instancia.
 * Síntesis de las actividades a realizar y Resolución de dudas.
 
+-------------------------------------------------------
 
-
-
-# Segundo encuentro 19/04
-## Definición Sprint 0
+# Encuentro 19/04
+## Sprint 0 (Daily Meeting)
 
 ### Objetivos:
 * Resolución de dudas de los diferentes equipos.
@@ -34,10 +36,17 @@ Welcome to the 2022-Fullstack-Proyecto-Integrador wiki!
 * Shirley Luz Frassa
 * Valentina Mercedes Carrascal
 
+-------------------------------------------------------
 
+# Encuentro 21/04
+## Sprint 0 (Review Meeting)
 
-# Tercer encuentro 25/04
-## Sprint 1 /Angular
+****** CONTENIDO AQUI ******
+
+-------------------------------------------------------
+
+# Encuentro 25/04
+## Sprint 1 /Angular (Planning Meeting)
 
 ### Objetivos:
 
@@ -49,8 +58,10 @@ Welcome to the 2022-Fullstack-Proyecto-Integrador wiki!
 * Definicion de modulos y componentes dentro del proyecto
 * division de los mismos
 
-# Cuarto encuentro 02/05
-## Sprint 1 /Angular - Documentacion de Backend - Script Bases de datos
+-------------------------------------------------------
+
+# Encuentro 02/05
+## Sprint 1 /Angular - Documentacion de Backend - Script Bases de datos (Daily Meeting)
 
 ### Objetivos:
 
@@ -60,24 +71,31 @@ Welcome to the 2022-Fullstack-Proyecto-Integrador wiki!
 * Revisión del product backlog y actualización de tareas/issues.
 * Reafirmación de prioridades acorde al tiempo restante para finalizar sprint con producto minimo viable.
 
+-------------------------------------------------------
 
+# Encuentro 07/05
+## Sprint 1 (Review Meeting)
 
-# Quinto encuentro 09/05
-## Sprint 2 /Angular - Django
+****** CONTENIDO AQUI ******
+
+-------------------------------------------------------
+
+# Encuentro 09/05
+## Sprint 2 /Angular - Django (Planning Meeting)
 
 ### Objetivos:
 
-*  lectura del sprint 2
-* revision del cierre de sprint 1
-* reagrupacion de equipo 
-* reeleccion de scrum master: Shirley/Valentina
-* debate sobre mesa de trabajo
-* reestructuracion de repositorio para trabajr en conjunto angular y django
+* Lectura del sprint 2
+* Revision del cierre de sprint 1
+* Reagrupacion de equipo 
+* Reeleccion de scrum master: Shirley/Valentina
+* Debate sobre mesa de trabajo
+* Reestructuracion de repositorio para trabajr en conjunto angular y django
 
+-------------------------------------------------------
 
-
-# Sexto encuentro 12/05
-## Sprint 2 /Angular - Django
+# Encuentro 12/05
+## Sprint 2 /Angular - Django (Daily Meeting)
 
 ### Objetivos:
 
@@ -85,10 +103,10 @@ Welcome to the 2022-Fullstack-Proyecto-Integrador wiki!
 * Debate y definición de los Servicios requeridos para los Componentes creados en Angular.
 * Debate sobre posibles métodos que contendrían los Servicios.
 
+-------------------------------------------------------
 
-
-# Séptimo encuentro 16/05
-## Sprint 2 /Angular - Django
+# Encuentro 16/05
+## Sprint 2 /Angular - Django (Daily Meeting)
 
 ### Objetivos:
 
@@ -97,8 +115,17 @@ Welcome to the 2022-Fullstack-Proyecto-Integrador wiki!
 * Debate y definición de las diferentes Aplicaciones que serán creadas dentro del proyecto de Django.
 * Revisión de tareas pendientes para poner en marcha la DB y Django, distribución de las mismas y ordenamiento por prioridad.
 
-# Octavo encuentro 23/05
-## Sprint 3 /Angular - Django (Mejora-Continuación)
+-------------------------------------------------------
+
+# Encuentro 21/05
+## Sprint 2 (Review Meeting)
+
+****** CONTENIDO AQUI ******
+
+-------------------------------------------------------
+
+# Encuentro 23/05
+## Sprint 3 /Angular - Django (Planning Meeting)
 
 ### Objetivos:
 
@@ -109,3 +136,15 @@ Welcome to the 2022-Fullstack-Proyecto-Integrador wiki!
 -Documentación: Actualizar documento IEEE830 y wiki.
 * Planeamiento de tiempos y organización para la posterior grabación del video de presentación del Proyecto.
 * Se definen nuevos Scrum Master para actual Sprint.
+
+-------------------------------------------------------
+
+# Encuentro 30/05
+## Sprint 3 /Angular - Django (Daily Meeting)
+
+### Objetivos:
+
+* Demostración de Login Backend realizado con Django Rest Framework.
+* Se realiza exposición y lectura colectiva de las actividades todavia incompletas del Sprint.
+* Nos ponemos de acuerdo para realizar las fusiones y merge correspondientes entre las diferentes ramas (Backend,Feature y Develop)
+* Demostración de las primeras grabaciones del Sprint del Proyecto y división de los contenidos entre los restantes integrantes.
