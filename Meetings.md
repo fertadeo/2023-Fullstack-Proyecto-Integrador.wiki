@@ -20,10 +20,10 @@ Projecto Fullstack-Proyecto-Integrador
 ### Objetivos:
 * Resolución de dudas de los diferentes equipos.
 * Coaching y coordinación por parte del Scrum master al equipo de trabajo.
-* compartir los requerimientos funcionales y no funcionales del proyecto ecommerce, con respecto al documento subido en la web sobre caracteristicas de la misma.
-* plasmar las acciones usuario cliente- usuario hotel.
+* Compartir los requerimientos funcionales y no funcionales del proyecto ecommerce, con respecto al documento subido en la web sobre caracteristicas de la misma.
+* Plasmar las acciones usuario cliente- usuario hotel.
 * Revisación del documento iEEE380 del año anterior y actualizacion de los nuevos requerimientos.
-* se linkea el proyecto del repo anterior https://github.com/FedeGonzalez2016/2022-Fullstack-Proyecto-Integrador.
+* Se linkea el proyecto del repo anterior https://github.com/FedeGonzalez2016/2022-Fullstack-Proyecto-Integrador.
 * Boceto de mapa de sitio.
 
 ### Integrantes confirmados:
@@ -41,7 +41,9 @@ Projecto Fullstack-Proyecto-Integrador
 # Encuentro 21/04
 ## Sprint 0 (Review Meeting)
 
-****** CONTENIDO AQUI ******
+*Dimos los nuevos pasos para encarar el proyecto de la mejor manera posible.
+*Renovación del proyecto del año pasado pero agregando Frameworks tanto para backend (DJango) como para frontend (Angular)
+*Ordenando documentación, eliminando la innecesaria y renovando la obsoleta.
 
 -------------------------------------------------------
 
@@ -56,7 +58,7 @@ Projecto Fullstack-Proyecto-Integrador
 * Lectura y division de los issues y userstories
 * Verificación de los tiempos con los requerimientos del proyecto.
 * Definicion de modulos y componentes dentro del proyecto
-* division de los mismos
+* Division de los mismos
 
 -------------------------------------------------------
 
@@ -76,7 +78,10 @@ Projecto Fullstack-Proyecto-Integrador
 # Encuentro 07/05
 ## Sprint 1 (Review Meeting)
 
-****** CONTENIDO AQUI ******
+*Se logra dividir las tareas para mayor eficiencia.
+*Los diferentes miembros del equipo empiezan o continuan su capacitación con las nuevas herramientas.
+*Se plantea un plan de avance para poder encarar el proyecto de la mejor manera posible.
+*Se prevee que para la próxima etapa los integrantes tendrán mas experiencia y conocimientos que en la presente.
 
 -------------------------------------------------------
 
@@ -120,7 +125,11 @@ Projecto Fullstack-Proyecto-Integrador
 # Encuentro 21/05
 ## Sprint 2 (Review Meeting)
 
-****** CONTENIDO AQUI ******
+*El equipo se presenta con ciertos obstáculos, al complejizarse el proyecto.
+*Logramos avanzar con los servicios y componentes del lado del Frontend, priorizando las diferentes funcionalidades.
+*Del lado del backend definimos los modelos y la base de datos, pero seguimos estamos puliendo el código.
+*Se avanza por ambos frentes tanto en registro como en login.
+*Se prevee continuar con las diferentes funcionalidades del proyecto en el próximo Sprint.
 
 -------------------------------------------------------
 
