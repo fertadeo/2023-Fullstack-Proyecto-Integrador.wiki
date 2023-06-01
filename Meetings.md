@@ -41,9 +41,9 @@ Projecto Fullstack-Proyecto-Integrador
 # Encuentro 21/04
 ## Sprint 0 (Review Meeting)
 
-*Dimos los nuevos pasos para encarar el proyecto de la mejor manera posible.
-*Renovación del proyecto del año pasado pero agregando Frameworks tanto para backend (DJango) como para frontend (Angular)
-*Ordenando documentación, eliminando la innecesaria y renovando la obsoleta.
+* Dimos los nuevos pasos para encarar el proyecto de la mejor manera posible.
+* Renovación del proyecto del año pasado pero agregando Frameworks tanto para backend (DJango) como para frontend (Angular)
+* Ordenando documentación, eliminando la innecesaria y renovando la obsoleta.
 
 -------------------------------------------------------
 
@@ -78,10 +78,10 @@ Projecto Fullstack-Proyecto-Integrador
 # Encuentro 07/05
 ## Sprint 1 (Review Meeting)
 
-*Se logra dividir las tareas para mayor eficiencia.
-*Los diferentes miembros del equipo empiezan o continuan su capacitación con las nuevas herramientas.
-*Se plantea un plan de avance para poder encarar el proyecto de la mejor manera posible.
-*Se prevee que para la próxima etapa los integrantes tendrán mas experiencia y conocimientos que en la presente.
+* Se logra dividir las tareas para mayor eficiencia.
+* Los diferentes miembros del equipo empiezan o continuan su capacitación con las nuevas herramientas.
+* Se plantea un plan de avance para poder encarar el proyecto de la mejor manera posible.
+* Se prevee que para la próxima etapa los integrantes tendrán mas experiencia y conocimientos que en la presente.
 
 -------------------------------------------------------
 
@@ -125,11 +125,11 @@ Projecto Fullstack-Proyecto-Integrador
 # Encuentro 21/05
 ## Sprint 2 (Review Meeting)
 
-*El equipo se presenta con ciertos obstáculos, al complejizarse el proyecto.
-*Logramos avanzar con los servicios y componentes del lado del Frontend, priorizando las diferentes funcionalidades.
-*Del lado del backend definimos los modelos y la base de datos, pero seguimos estamos puliendo el código.
-*Se avanza por ambos frentes tanto en registro como en login.
-*Se prevee continuar con las diferentes funcionalidades del proyecto en el próximo Sprint.
+* El equipo se presenta con ciertos obstáculos, al complejizarse el proyecto.
+* Logramos avanzar con los servicios y componentes del lado del Frontend, priorizando las diferentes funcionalidades.
+* Del lado del backend definimos los modelos y la base de datos, pero seguimos estamos puliendo el código.
+* Se avanza por ambos frentes tanto en registro como en login.
+* Se prevee continuar con las diferentes funcionalidades del proyecto en el próximo Sprint.
 
 -------------------------------------------------------
 
