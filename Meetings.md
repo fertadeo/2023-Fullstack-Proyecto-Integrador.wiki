@@ -157,3 +157,26 @@ Projecto Fullstack-Proyecto-Integrador
 * Se realiza exposición y lectura colectiva de las actividades todavia incompletas del Sprint.
 * Nos ponemos de acuerdo para realizar las fusiones y merge correspondientes entre las diferentes ramas (Backend,Feature y Develop)
 * Demostración de las primeras grabaciones del Sprint del Proyecto y división de los contenidos entre los restantes integrantes.
+
+-------------------------------------------------------
+
+# Encuentro 06/06
+## Sprint 3 /Angular - Django (Review Meeting)
+
+### Objetivos:
+
+* Se discute el progreso y los resultados del Sprint 3.
+* Se muestran y analizan las funcionalidades desarrolladas, como el registro y el inicio de sesión.
+* Se mencionan los problemas y desafíos encontrados durante el sprint.
+* Se discuten las mejoras y ajustes necesarios para las funcionalidades implementadas.
+* Se plantea la necesidad de conectar la función de inicio de sesión con la API correspondiente.
+
+## Sprint 4 /Angular - Django (Planning Meeting)
+
+### Objetivos:
+
+* Se establece la agenda y las metas para el Sprint 4.
+* Se discuten las tareas y funcionalidades que se abordarán durante el sprint.
+* Se asignan las tareas a los miembros del equipo, considerando el trabajo en el frontend (Angular) y el backend (Django).
+* Se mencionan posibles mejoras o adiciones, como un panel de control para la administración de productos y clientes.
+* Se plantea la importancia de probar y documentar adecuadamente las nuevas funcionalidades antes de su implementación.
