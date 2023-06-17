@@ -210,3 +210,21 @@ Resolución de problemas en el desarrollo de la aplicación:
 
 Demostrar cómo utilizar la herramienta OBS para simplificar el trabajo de grabación:
 * Se exploraron opciones como mezcladores de audio, audio del escritorio, control de micrófono, captura y nombramiento de pantalla.
+
+-------------------------------------------------------
+
+# Encuentro 16/06
+## Sprint 4 /Django - Angular (Daily Meeting)
+
+### Objetivos:
+
+* Comprender los métodos "get", "get all", "getbyid", "post" y "put" en el contexto de los servicios.
+* Definir el uso de los métodos "post" y "put" para crear y modificar servicios respectivamente.
+* Confirmar que los servicios no se modificarán desde el panel de front-end, ya que serán siempre los mismos.
+* Acceder al panel de control de Django como superusuario.
+* Probar los endpoints utilizando Postman, como una herramienta complementaria para facilitar el trabajo.
+* Investigar cómo ocultar el método utilizado en la URL.
+* Definir roles de usuarios como "usuario común" y "superusuario".
+* Investigar sobre la pasarela de pagos de Mercado Pago y cómo se relaciona con el front-end.
+* Explorar la implementación de rutas protegidas.
+* Investigar cómo evitar que los archivos de caché (.pyc) afecten los commits utilizando un archivo gitignore.
