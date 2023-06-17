@@ -188,7 +188,7 @@ Projecto Fullstack-Proyecto-Integrador
 
 ### Objetivos:
 
-1. Progreso del proyecto y tareas individuales:
+Progreso del proyecto y tareas individuales:
 # Se realizar cambios en el proceso de registro.
 # Se busca implementar una API de correo electrónico.
 # Se investiga sobre cómo Crear una pasarela de pago (simulando respuestas de pago para integrar correctamente en el futuro).
@@ -196,17 +196,17 @@ Projecto Fullstack-Proyecto-Integrador
 # Se habla sobre crear un video demostrativo de las funcionalidades del sistema, considerándolo una demo para posibles clientes.
 # Se solucionan problemas técnicos, como la gestión de bases de datos y errores con Python en un equipo.
 
-2. Demostración del backend de inicio de sesión:
+Demostración del backend de inicio de sesión:
 # Se agenda una demostración del backend del sistema realizado con Django Rest Framework.
 
-3. Fusión de ramas y merge:
+Fusión de ramas y merge:
 # Acordar realizar las fusiones y merge correspondientes entre las diferentes ramas (Backend, Feature y Develop).
 
-4. Resolución de problemas en el desarrollo de la aplicación:
+Resolución de problemas en el desarrollo de la aplicación:
 # Abordar dificultades con la función de inicio de sesión y buscar soluciones.
 # Integrar diferentes aspectos de la aplicación.
 # Resolver problemas relacionados con la migración de datos y la gestión de bases de datos.
 # Establecer pautas para manejar datos e información existentes cuando se unan nuevos miembros al proyecto.
 
-5. Demostrar cómo utilizar la herramienta OBS para simplificar el trabajo remoto.
+Demostrar cómo utilizar la herramienta OBS para simplificar el trabajo remoto.
 # Se exploraron opciones como mezcladores de audio, audio del escritorio, control de micrófono, captura y nombramiento de pantalla.
