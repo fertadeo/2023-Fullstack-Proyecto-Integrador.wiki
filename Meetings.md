@@ -189,24 +189,24 @@ Projecto Fullstack-Proyecto-Integrador
 ### Objetivos:
 
 Progreso del proyecto y tareas individuales:
-# Se realizar cambios en el proceso de registro.
-# Se busca implementar una API de correo electrónico.
-# Se investiga sobre cómo Crear una pasarela de pago (simulando respuestas de pago para integrar correctamente en el futuro).
-# Se desarrolla un panel de control para superusuarios.
-# Se habla sobre crear un video demostrativo de las funcionalidades del sistema, considerándolo una demo para posibles clientes.
-# Se solucionan problemas técnicos, como la gestión de bases de datos y errores con Python en un equipo.
+* Se realizar cambios en el proceso de registro.
+* Se busca implementar una API de correo electrónico.
+* Se investiga sobre cómo Crear una pasarela de pago (simulando respuestas de pago para integrar correctamente en el futuro).
+* Se desarrolla un panel de control para superusuarios.
+* Se habla sobre crear un video demostrativo de las funcionalidades del sistema, considerándolo una demo para posibles clientes.
+* Se solucionan problemas técnicos, como la gestión de bases de datos y errores con Python en un equipo.
 
 Demostración del backend de inicio de sesión:
-# Se agenda una demostración del backend del sistema realizado con Django Rest Framework.
+* Se agenda una demostración del backend del sistema realizado con Django Rest Framework.
 
 Fusión de ramas y merge:
-# Acordar realizar las fusiones y merge correspondientes entre las diferentes ramas (Backend, Feature y Develop).
+* Se acordó realización ordenada de las fusiones y merge correspondientes entre las diferentes ramas (Backend, Feature y Develop).
 
 Resolución de problemas en el desarrollo de la aplicación:
-# Abordar dificultades con la función de inicio de sesión y buscar soluciones.
-# Integrar diferentes aspectos de la aplicación.
-# Resolver problemas relacionados con la migración de datos y la gestión de bases de datos.
-# Establecer pautas para manejar datos e información existentes cuando se unan nuevos miembros al proyecto.
+* Se abordará dificultades con la función de inicio de sesión y buscar soluciones.
+* Se integrarán diferentes aspectos de la aplicación.
+* Se resolverán problemas relacionados con la migración de datos y la gestión de bases de datos.
+* Estableceremos pautas para manejar datos e información existentes cuando se unan nuevos miembros al proyecto.
 
-Demostrar cómo utilizar la herramienta OBS para simplificar el trabajo remoto.
-# Se exploraron opciones como mezcladores de audio, audio del escritorio, control de micrófono, captura y nombramiento de pantalla.
+Demostrar cómo utilizar la herramienta OBS para simplificar el trabajo de grabación:
+* Se exploraron opciones como mezcladores de audio, audio del escritorio, control de micrófono, captura y nombramiento de pantalla.
