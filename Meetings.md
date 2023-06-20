@@ -228,3 +228,22 @@ Demostrar cómo utilizar la herramienta OBS para simplificar el trabajo de graba
 * Investigar sobre la pasarela de pagos de Mercado Pago y cómo se relaciona con el front-end.
 * Explorar la implementación de rutas protegidas.
 * Investigar cómo evitar que los archivos de caché (.pyc) afecten los commits utilizando un archivo gitignore.
+
+-------------------------------------------------------
+
+# Encuentro 20/06
+## Sprint 4 /Django - Angular (Review Meeting)
+
+### Metas logradas:
+
+* Creados todos los Modelos del lado del backend necesarios para el funcionamiento del software.
+* Creados exitosamente los endpoints correspondientes para obtener los servicios disponibles y de cada habitación, y asi poder realizar las reservas.
+* Fusión e integración correcta entre el Backend y el Frontend, realizando las pruebas correspondientes.
+* Probados los endpoints utilizando Postman, (herramienta complementaria útil para depurar/testear el software desarrollado).
+
+### Conclusiones:
+* Opiniones generales y diversas del grupo, propuestas de mejoras para un posible futuro proyecto.
+* Realizar pruebas correspondientes para solucionar bugs y dar madurez al proyecto.
+* Se requiere mayor tiempo para asimilar los nuevos conceptos y adoptar las nuevas tecnologías.
+* Constante proceso de retroalimentación para el incremento de funcionalidades y mejora de la calidad del sistema.
+
